@@ -8,5 +8,7 @@ The first installation outside Chris's home [appeared later in 2010.](https://po
 
 The first installations were on the 'Chumby' device, an 8 inch open hardware display that is no longer manufactured. Shortly after we began offering larger screens using generic Intel boxes running Linux using any display with an HDMI interface.
 
+The project was initially conceived to support multiple cities and transit agencies, and proof-of-concept was demonstrated for several bay area and east coast transit systems. The architecture accommodates 'adapters' for different arrival web services. However, implementation has focused exclusively on Portland, Oregon.
+
 Eventually we switched to the lower cost Raspberry Pi processor, introduced in 2012. Today (2021) there are about 60 displays in the community, and we are working with a Metro grant to deploy another 10 in East Portland. 
 
