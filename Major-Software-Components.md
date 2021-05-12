@@ -2,5 +2,13 @@
 
 * Configuration Management Tool
    * Replicated Configuration Stores
-* Stops Import Process
+* Stops Import Process and Data Store
 * Agencies Data Store
+* Raspberry Pi Web Kiosk Configuration
+* JavaScript Bootloader Process
+* Application Stack Architecture
+   * Agency Adapters
+   * Arrivals Queue Manager
+   * Display Application Layer
+   * Weather Add-on
+   * BIKETOWN Add-on
