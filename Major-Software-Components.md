@@ -10,5 +10,7 @@
    * Agency Adapters
    * Arrivals Queue Manager
    * Display Application Layer
+   * Health Reporting (and remote restart)
+   * Error reporting
    * Weather Add-on
    * BIKETOWN Add-on
