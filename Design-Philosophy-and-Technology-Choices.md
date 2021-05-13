@@ -8,7 +8,7 @@ A major goal of the project was to keep unit cost low so cost would not be a con
 * Design in redundancy at every level so an individual provider outage does not create a single point of failure
 * Design for auto-recovery from interruptions of service like power outages or Internet outages
 
-The display application technology is JavaScript with selected libraries (including jQuery).
+The display application technology is JavaScript with selected libraries (including jQuery). The supporting web services and data structures are almost entirely JSON (over HTTP/REST).
 
 The major 'back end' system is the configuration management application, which allows configuration of which transit lines at which stops will show on a given screen. This system was built in CouchApp, the application layer for the CouchDB database. CouchApp is no longer a popular tool and one project goal is to migrate to a more modern and mainstream tool for configuration management.
 
