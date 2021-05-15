@@ -7,10 +7,10 @@
 * Raspberry Pi Web Kiosk Configuration
 * JavaScript Bootloader Process
 * Application Stack Architecture
-   * Agency Adapters
+   * Service Adapters
    * Arrivals Queue Manager
    * Display Application Layer
    * Health Reporting (and remote restart)
-   * Error reporting
+   * [[Error reporting]]
    * Weather Add-on
    * BIKETOWN Add-on
