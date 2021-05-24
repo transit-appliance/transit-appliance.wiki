@@ -20,4 +20,12 @@ The tool uses an accordion UI, with the following pages:
 
 * Application selection
 
-  Make the choice of which display application to use. There are typically two choices per application, one for the development tier and one for the production tier.
+  Make the choice of which display application to use. There are typically two choices per application, one for the development tier and one for the production tier
+
+* Choose Display Options
+
+  Provides application-specific options to customize the display
+
+* Try the Configuration
+
+  Displays a URL that will launch the configuration in a new window
