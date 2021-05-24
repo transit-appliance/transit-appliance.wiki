@@ -10,4 +10,5 @@ The tool uses an accordion UI, with the following pages:
    * Street address
    * Nickname (human readable name)
    * Time Zone (all configurations are currently in Pacific Time)
+![registration page](https://github.com/transit-appliance/transit-appliance/blob/main/registration.png?raw=true)
 * Transit Stops and Lines
