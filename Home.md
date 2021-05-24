@@ -6,3 +6,4 @@ Transit Appliance is a project of Portland Transport, a non-profit based in Port
 * [[Project History]]
 * [[Design Philosophy and Technology Choices]]
 * [[Major Software Components]]
+* [[To Do List]]
