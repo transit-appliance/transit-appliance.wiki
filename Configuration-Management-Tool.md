@@ -12,3 +12,4 @@ The tool uses an accordion UI, with the following pages:
    * Time Zone (all configurations are currently in Pacific Time)
 ![registration page](https://github.com/transit-appliance/transit-appliance/blob/main/registration.png?raw=true)
 * Transit Stops and Lines
+https://github.com/transit-appliance/transit-appliance/blob/main/stops.png?raw=true
