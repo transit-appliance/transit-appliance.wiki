@@ -12,7 +12,7 @@
    * Display Application Layer
    * Health Reporting (and remote restart)
    * [[Error reporting]]
-   * Weather Add-on
+   * [[Weather Add-on]]
    * BIKETOWN Add-on
 * Resources
    * Domains and Services
