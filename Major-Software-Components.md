@@ -5,7 +5,7 @@
 * [[Stops Import Process and Data Store]]
 * [[Agencies Data Store]]
 * [[Raspberry Pi Web Kiosk Configuration]]
-* JavaScript Bootloader Process
+* JavaScript Bootloader
 * Application Stack Architecture
    * Service Adapters
    * Arrivals Queue Manager
