@@ -8,4 +8,4 @@
 * Move configuration management application out of CouchApp to something more broadly supported
    * Needs to include a user management component
    * Ideally would support a nested configuration to support the multi-page displays (manually managed today)
-* Replace weather API. Currently we use the Dark Sky API, which is no longer accepting new API key requests. We'd like to find an alternative that can be long-lived.
+* Replace weather API. Currently we use the Dark Sky API, which is no longer accepting new API key requests, and which we expect will eventually be deprecated. We'd like to find an alternative that can be long-lived.
