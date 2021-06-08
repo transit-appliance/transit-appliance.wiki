@@ -23,12 +23,12 @@ unclutter allows the cursor to be hidden when inactive. The Perl modules are use
 
 The kiosk autostarts by adding the following lines to /etc/xdg/lxsession/LXDE-pi/autostart
 
-    `xset -dpms`
-    `xset s off`
-    `xset s noblank`
+    xset -dpms
+    xset s off
+    xset s noblank
 
-    `unclutter -idle 0 &`
-    `/etc/raspbian-loader/transit-appliance-loader/startup.sh`
+    unclutter -idle 0 &
+    /etc/raspbian-loader/transit-appliance-loader/startup.sh
 
 
 Chris Smith <chris@chrissmith.us>
