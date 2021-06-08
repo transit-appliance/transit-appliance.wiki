@@ -30,23 +30,12 @@ The kiosk autostarts by adding the following lines to /etc/xdg/lxsession/LXDE-pi
     unclutter -idle 0 &
     /etc/raspbian-loader/transit-appliance-loader/startup.sh
 
+## startup.sh
 
-Chris Smith <chris@chrissmith.us>
-Nov 21, 2020, 2:46 PM
-to Chris
+The startup.sh process uses Perl to obtain the MAC address for the processor's hardware connection (ETH0), which is used as a unique identifier for the device's configuration. This is written out to a JavaScript file to make it available to the [[JavaScript Bootloader]] (discussed separately). The startup script then launches the Chromium web browser in a loop (so that if it crashes it is relaunched) loading an HTML file from disk which initiates the bootloader.
 
-- start from standard desktop OS
-- add packages:
-apt-get install unclutter
-apt-get install lwp-perl
-apt-get install libjson-perl
-- add the following to the end of /etc/xdg/lxsession/LXDE-pi|autostart
+## cron jobs and recoverability
 
-xset -dpms
-xset s off
-xset s noblank
+Our kiosk configuration also adds three cron jobs:
 
-unclutter -idle 0 &
-/etc/raspbian-loader/transit-appliance-loader/startup.sh
 
-- turn on overlay via raspi-config
