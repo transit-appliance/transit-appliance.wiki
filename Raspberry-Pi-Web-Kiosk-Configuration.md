@@ -38,4 +38,17 @@ The startup.sh process uses Perl to obtain the MAC address for the processor's h
 
 Our kiosk configuration also adds three cron jobs:
 
+   # regularly check network connectivity and reboot if we have issues
+   0,10,20,30,40,50 * * * * /etc/raspbian-loader/transit-appliance-loader/check_network.pl
 
+   # communicate healthcheck ping from OS level
+   0,30 * * * * /etc/raspbian-loader/transit-appliance-loader/oshealth.pl
+
+   # reboot daily
+   0 3 * * * /sbin/shutdown -r now
+
+The first script tests network connectivity every 10 minutes and reboots the device if connectivity has been lost.
+
+The second script is part of a heartbeat process that both reports OS status and queries whether application level heartbeats are healthy. If the heartbeat server reports that the device is not running correctly, the device reboots.
+
+The final script reboots the device daily in the early morning. This is intended to head off any issues (e.g., memory leaks) from long-running processes.
