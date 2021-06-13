@@ -8,6 +8,12 @@ Transit Board by Line is our bread and butter display application. It uses the I
 
 ![](https://github.com/transit-appliance/transit-appliance/blob/main/isotope.png?raw=true)
 
+It orders lines by type of service in this order:
+
+* MAX (color coded)
+* Streetcar (color coded)
+* Frequent Service 
+
 ## Wrapper Applications
 
 We have two wrapper applications that load other applications in iframes and 'page' between them. This is helpful in locations where all the available transit will not fit on one page.
