@@ -9,7 +9,7 @@
 * Application Stack Architecture
    * [[Agency and Service Adapters]]
    * [[Arrivals Queue Manager]]
-   * Display Application Layer
+   * [[Display Applications]]
    * Health Reporting (and remote restart)
    * [[Error reporting]]
    * [[Weather Add-on]]
