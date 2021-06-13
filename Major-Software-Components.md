@@ -7,7 +7,7 @@
 * [[Raspberry Pi Web Kiosk Configuration]]
 * [[JavaScript Bootloader]]
 * Application Stack Architecture
-   * Service Adapters
+   * [[Agency and Service Adapters]]
    * Arrivals Queue Manager
    * Display Application Layer
    * Health Reporting (and remote restart)
