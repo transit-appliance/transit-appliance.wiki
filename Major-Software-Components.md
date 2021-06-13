@@ -8,7 +8,7 @@
 * [[JavaScript Bootloader]]
 * Application Stack Architecture
    * [[Agency and Service Adapters]]
-   * Arrivals Queue Manager
+   * [[Arrivals Queue Manager]]
    * Display Application Layer
    * Health Reporting (and remote restart)
    * [[Error reporting]]
