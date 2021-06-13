@@ -12,7 +12,10 @@ It orders lines by type of service in this order:
 
 * MAX (color coded)
 * Streetcar (color coded)
-* Frequent Service 
+* Frequent Service (gray background)
+* Local Service (white background)
+
+Within each group the arrivals are ordered by line number.
 
 ## Wrapper Applications
 
