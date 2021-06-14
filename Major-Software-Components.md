@@ -13,6 +13,7 @@
    * [[Health Reporting]] (and remote or recovery restart)
    * [[Error reporting]]
    * [[Weather Add-on]]
-   * BIKETOWN Add-on
+   * [[BIKETOWN Add-on]]
+   * [[Dashboard Application]]
 * Resources
    * Domains and Services
