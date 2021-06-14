@@ -9,3 +9,5 @@
    * Needs to include a user management component
    * Ideally would support a nested configuration to support the multi-page displays (manually managed today)
 * Replace weather API. Currently we use the Dark Sky API, which is no longer accepting new API key requests, and which we expect will eventually be deprecated. We'd like to find an alternative that can be long-lived.
+* Update health heartbeat tools to use an appropriate time series data store, perhaps something like InfluxDB
+* Add some kind of display of availability of eScooters, perhaps on a map?
