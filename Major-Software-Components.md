@@ -10,7 +10,7 @@
    * [[Agency and Service Adapters]]
    * [[Arrivals Queue Manager]]
    * [[Display Applications]]
-   * Health Reporting (and remote restart)
+   * [[Health Reporting]] (and remote or recovery restart)
    * [[Error reporting]]
    * [[Weather Add-on]]
    * BIKETOWN Add-on
