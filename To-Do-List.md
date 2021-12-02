@@ -11,3 +11,5 @@
 * Replace weather API. Currently we use the Dark Sky API, which is no longer accepting new API key requests, and which we expect will eventually be deprecated. We'd like to find an alternative that can be long-lived.
 * Update health heartbeat tools to use an appropriate time series data store, perhaps something like InfluxDB
 * Add some kind of display of availability of eScooters, perhaps on a map?
+* Investigate wireless data for locations that do not have access to a local network
+* Investigate better/more modern display designs/frameworks
